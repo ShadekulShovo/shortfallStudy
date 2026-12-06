@@ -1,0 +1,9 @@
+# CPU only. Versions are the ones the results were produced with.
+numpy==2.4.6
+pandas==3.0.6
+scikit-learn==1.9.1
+lightgbm==4.7.0
+scipy
+pyarrow
+torch==2.14.1
+matplotlib

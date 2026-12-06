@@ -1,0 +1,7 @@
+split,kind,level,rows,rows_differing,max_gap
+val,nrm,0.8,3696,0,0.0
+val,nrm,0.9,3696,0,0.0
+val,abs,0.8,3696,0,0.0
+val,abs,0.9,3696,0,0.0
+test,nrm,0.8,3198,0,0.0
+test,nrm,0.9,3198,0,0.0

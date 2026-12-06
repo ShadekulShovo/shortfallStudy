@@ -1,0 +1,20 @@
+key,value,source
+panel_rows,15470.0,model_panel_v1
+panel_series,376.0,model_panel_v1
+panel_countries,146.0,model_panel_v1
+panel_year_min,1981.0,model_panel_v1
+panel_year_max,2024.0,model_panel_v1
+test_rows_T1_official,3106.0,preds_test_all
+test_rows_T2_estimated,92.0,preds_test_all
+plant_scen_median,37.0,preds_test_all
+plant_scen_min,16.0,preds_test_all
+plant_scen_max,43.0,preds_test_all
+saved_table_check_count,40.0,recompute vs saved tables
+saved_table_check_maxgap,8.326672684688674e-17,recompute vs saved tables
+combo_Brier,0.15355874909073475,post hoc
+combo_PR_AUC,0.5058837918021863,post hoc
+H2_p_seed_min,0.043478260869565216,"saved predictions, 20 seeds"
+H2_p_seed_max,0.05647176411794103,"saved predictions, 20 seeds"
+ECE10_b1,0.037205655965558526,"equal width, 10 bins"
+ECE10_plant_lgb,0.029051433412869237,"equal width, 10 bins"
+ECE10_lgb_u,0.020385366680146892,"equal width, 10 bins"

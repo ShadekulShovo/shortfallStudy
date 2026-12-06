@@ -1,0 +1,7 @@
+set,model,n,agreement_saved,agreement_rebuilt,sign_flips_vs_saved
+all signed inputs (set in advance),kan,48,0.75,0.75,0
+all signed inputs (set in advance),lgb,48,0.7291666666666666,0.7291666666666666,0
+without the four water balance inputs by stage and season (post hoc),kan,32,0.9375,0.9375,0
+without the four water balance inputs by stage and season (post hoc),lgb,32,0.8125,0.8125,0
+without season water balance only (post hoc),kan,44,0.75,0.75,0
+without season water balance only (post hoc),lgb,44,0.75,0.75,0

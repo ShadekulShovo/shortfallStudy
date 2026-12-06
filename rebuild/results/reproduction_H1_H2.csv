@@ -1,0 +1,5 @@
+analysis,hypothesis,lgb,b1,n_rows,n_series,diff,ci_low,ci_high,p_one_sided,p_below_holm_threshold,interval95_excludes_zero,reading
+saved,H1 Brier all series,0.1402677129883881,0.1612592530240639,3198,376,-0.0209915400356758,-0.0260579940730879,-0.0158852717310045,0.0004997501249375,True,True,
+saved,H2 RMSE major producers,0.1546264985891583,0.1630974081733941,698,80,-0.0084709095842357,-0.0212902366269694,0.0014991753505595,0.0509745127436281,False,False,"H2 frozen verdict stays NOT SUPPORTED; this row is a rebuild or reproduction check, not a new verdict"
+rebuilt,H1 Brier all series,0.1402677129883881,0.1612592530240639,3198,376,-0.0209915400356758,-0.0260579940730879,-0.0158852717310045,0.0004997501249375,True,True,
+rebuilt,H2 RMSE major producers,0.1542104154995585,0.1630974081733941,698,80,-0.0088869926738356,-0.0214600974076285,0.0008248951963228,0.041479260369815,True,False,"H2 frozen verdict stays NOT SUPPORTED; this row is a rebuild or reproduction check, not a new verdict"

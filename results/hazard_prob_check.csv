@@ -1,0 +1,5 @@
+column,rows,saved_rows,max_gap
+obs,14784,14784,0.0
+p_hat,14784,14784,0.0
+n_past,14784,14784,0.0
+p_const,14784,14784,0.0

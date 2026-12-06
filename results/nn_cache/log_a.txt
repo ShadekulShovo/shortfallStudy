@@ -1,0 +1,16 @@
+origin 2017 maize: 97 s
+origin 2017 rice: 67 s
+origin 2017 soybean: 91 s
+origin 2017 wheat: 147 s
+origin 2019 maize: 176 s
+origin 2019 rice: 179 s
+origin 2019 soybean: 99 s
+origin 2019 wheat: 110 s
+origin 2021 maize: 206 s
+origin 2021 rice: 153 s
+origin 2021 soybean: 61 s
+origin 2021 wheat: 70 s
+origin 2023 maize: 102 s
+origin 2023 rice: 72 s
+origin 2023 soybean: 33 s
+origin 2023 wheat: 64 s

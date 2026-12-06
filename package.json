@@ -1,0 +1,11 @@
+{
+  "name": "agrowindow-yield-shortfall",
+  "private": true,
+  "description": "Builds the manuscript .docx from result files",
+  "scripts": {
+    "manuscript": "node scripts/make_manuscript.js original rebuild"
+  },
+  "dependencies": {
+    "docx": "^9.8.1"
+  }
+}
